@@ -1,0 +1,6 @@
+{
+  "name": "ProctorGuard CBT",
+  "description": "Real-time CBT Proctoring system with anti-cheating monitoring and admin dashboard.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
